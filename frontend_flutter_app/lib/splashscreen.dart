@@ -48,7 +48,7 @@ class _SplashscreenState extends State<Splashscreen>
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: const Color(0xFF0F1720),
+      backgroundColor: const Color.fromARGB(255, 163, 168, 174),
       body: Center(
         child: FadeTransition(
           opacity: _controller.drive(Tween(begin: 0.4, end: 1.0)),

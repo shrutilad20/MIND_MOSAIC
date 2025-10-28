@@ -130,7 +130,7 @@ class LoginScreen extends StatelessWidget {
 
               const SizedBox(height: 30),
 
-              // Signup Redirect
+              // ✅ Signup Redirect (Fixed Now)
               Row(
                 mainAxisAlignment: MainAxisAlignment.center,
                 children: [
@@ -140,7 +140,7 @@ class LoginScreen extends StatelessWidget {
                   ),
                   TextButton(
                     onPressed: () {
-                      // navigate to signup page next ✅
+                      Navigator.pushNamed(context, '/signup');
                     },
                     child: const Text(
                       "Create Account",
