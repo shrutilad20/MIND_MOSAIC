@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "667232753653",
+    "project_id": "mindmosaic-1c5af",
+    "storage_bucket": "mindmosaic-1c5af.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:667232753653:android:b670c7ef8476ecff2ff2bc",
+        "android_client_info": {
+          "package_name": "com.example.frontend_flutter_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDA-h5KoqwYVktCRY8MtFOQJIhK-ZLY7Bs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
