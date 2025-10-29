@@ -3,11 +3,9 @@ import 'word_search_game.dart';
 
 class MoodTracker extends StatefulWidget {
   const MoodTracker({super.key});
-
   @override
   State<MoodTracker> createState() => _MoodTrackerState();
 }
-
 class _MoodTrackerState extends State<MoodTracker> with SingleTickerProviderStateMixin {
   late AnimationController _animationController;
   String? selectedMood;
