@@ -8,7 +8,7 @@ import 'patient_dashboard.dart';
 import 'mood_tracker.dart';
 import 'daily_routine.dart';
 import 'journal_voice_page.dart';
-//import 'emergency_help_page.dart';
+import 'games_list_page.dart';
 
 void main() {
   runApp(const MyApp());
@@ -23,7 +23,9 @@ class MyApp extends StatelessWidget {
       debugShowCheckedModeBanner: false,
       title: 'Mind Mosaic',
       theme: ThemeData(
-        scaffoldBackgroundColor: const Color(0xFFF6F3EF),
+        scaffoldBackgroundColor: const Color(0xFFFFF5F7),
+        fontFamily: 'Poppins', // Optional: Use a custom font
+        useMaterial3: true,
       ),
 
       // ✅ Start from Splash
@@ -43,7 +45,7 @@ class MyApp extends StatelessWidget {
         '/mood': (context) => const MoodTracker(),
         '/routine': (context) => const DailyRoutinePage(),
         '/journal': (context) => const JournalPage(),
-      //  '/help': (context) => const EmergencyHelpPage(),
+        '/games': (context) => const GamesListPage(),
       },
     );
   }
